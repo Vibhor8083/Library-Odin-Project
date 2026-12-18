@@ -88,7 +88,7 @@ function displayBooks(book) {
         myLibrary.splice(index, 1);
         div.remove()
     })
-    toggle.addEventListener("click", (book) => {
+    toggle.addEventListener("click", () => {
         book.toggleRead();
         p.textContent = book.read ? "Read" : "Not Read Yet";
     })
